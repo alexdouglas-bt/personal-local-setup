@@ -1,0 +1,7 @@
+#!/bin/bash
+
+PROFILE="data-ingest-profile"
+AWS_PATH=$(which aws)
+
+# run aws commands
+aws ssm describe-parameters --profile $PROFILE --query 'Parameters[*].Name' --output text
